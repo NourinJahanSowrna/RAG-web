@@ -1,0 +1,45 @@
+# =========================
+# Environment variables
+# =========================
+.env
+
+# =========================
+# Python cache & bytecode
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Virtual environments (even if you don't use them)
+# =========================
+venv/
+.env/
+.venv/
+
+# =========================
+# Chroma vector database (generated at runtime)
+# =========================
+chroma_db/
+
+# =========================
+# Streamlit files
+# =========================
+.streamlit/secrets.toml
+
+# =========================
+# OS-specific files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Jupyter artifacts (if any)
+# =========================
+.ipynb_checkpoints/
